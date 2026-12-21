@@ -6,7 +6,7 @@ description: Read, search and crawl the live web with the MeshArc tools. Use whe
 # Working with the web through MeshArc
 
 
-The `mesharc` MCP server gives you 23 tools. Pick the smallest one that answers the question.
+The `mesharc` MCP server gives you these tools. Pick the smallest one that answers the question.
 
 | The user wants | Use |
 |---|---|
@@ -32,7 +32,7 @@ The `mesharc` MCP server gives you 23 tools. Pick the smallest one that answers 
 - A long crawl, run, batch or search can come back as a job. Follow it with `get_job` rather than starting it again.
 - Reach for `run_agent` only when the answer needs several pages or sites: when you know what to fetch, `search_web` and `scrape_urls` are quicker and cheaper. An agent run always comes back as a job; check it with `get_job` every 30 to 60 seconds. `max_credits` caps the whole run (it pays the model's tokens as well as the pages); a cap under about 50 can stop a run before its first step, so for a small question use around 100.
 - To watch a whole site's pages use a project; to keep watching a search or a question (mentions, rankings, prices) use `create_monitor`.
-- `delete_project` works only on a local server with an admin key. On the hosted server, use `archive_project`: the project stops running, and is deleted after 30 days unless the user restores it in the MeshArc app. Both ask for the project's name repeated back.
+- To remove a project, use `archive_project`: the project stops running, and is deleted after 30 days unless the user restores it in the MeshArc app. It asks for the project's name repeated back.
 
 ## Signing in
 

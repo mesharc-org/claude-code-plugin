@@ -24,7 +24,7 @@ claude plugin install mesharc@mesharc
 
 ## What you get
 
-- **The `mesharc` MCP server**, with 23 tools: `search_web`, `scrape_urls`, `screenshot_url`, `map_site`, `crawl_site`, `list_projects`, `get_project`, `create_project`, `update_project`, `delete_project`, `archive_project`, `start_run`, `list_runs`, `list_pages`, `get_changes`, `run_agent`, `continue_agent`, `create_monitor`, `list_monitors`, `pause_monitor`, `get_monitor_rows`, `get_job` and `cancel_job`.
+- **The `mesharc` MCP server**, with tools for the web and for the sites you watch: `search_web`, `scrape_urls`, `screenshot_url`, `map_site`, `crawl_site`, `list_projects`, `get_project`, `create_project`, `update_project`, `archive_project`, `start_run`, `list_runs`, `list_pages`, `get_changes`, `run_agent`, `continue_agent`, `create_monitor`, `list_monitors`, `pause_monitor`, `get_monitor_rows`, `get_job` and `cancel_job`.
 - **A skill, `mesharc-web`**, that tells Claude which tool fits which request and how to avoid spending credits it does not need to.
 
 Try asking:
@@ -34,6 +34,14 @@ Try asking:
 - "Crawl only the blog of hotspotseo.com, weekly, and tell me what changed since last week."
 - "Find the monthly price of each plan on three competitors' pricing pages, with sources."
 - "Search the news for our brand every morning and tell me what is new."
+
+## What it runs and sends
+
+- Nothing runs on your machine: the plugin is a skill (text) and the address of the hosted MCP server. It has no hooks, scripts or commands.
+- What Claude passes to a tool (URLs, search queries, questions for the agent, project settings) goes to `https://mcp.mesharc.dev`, which acts as the MeshArc workspace you signed in to. MeshArc fetches the pages, and keeps the results in that workspace.
+- A question given to `run_agent`, with the text of the pages it reads, also goes to OpenAI's model, unless the workspace has connected its own.
+- What is stored, for how long, and who else handles it: [privacy policy](https://mesharc.dev/legal/privacy).
+- To disconnect, revoke the connection's key in MeshArc under Settings → API keys.
 
 ## Pricing
 
