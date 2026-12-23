@@ -39,7 +39,7 @@ Try asking:
 
 - Nothing runs on your machine: the plugin is a skill (text) and the address of the hosted MCP server. It has no hooks, scripts or commands.
 - What Claude passes to a tool (URLs, search queries, questions for the agent, project settings) goes to `https://mcp.mesharc.dev`, which acts as the MeshArc workspace you signed in to. MeshArc fetches the pages, and keeps the results in that workspace.
-- A question given to `run_agent`, with the text of the pages it reads, also goes to OpenAI's model, unless the workspace has connected its own.
+- A question for the agent, with the text of the pages it reads, also goes to OpenAI's model: from `run_agent` and `continue_agent`, and from a `create_monitor` of kind `agent` each time it runs. An agent run uses a model the workspace has connected only if it was set up that way in the MeshArc app or API; `run_agent` and `create_monitor` cannot choose one.
 - What is stored, for how long, and who else handles it: [privacy policy](https://mesharc.dev/legal/privacy).
 - To disconnect, revoke the connection's key in MeshArc under Settings → API keys.
 
