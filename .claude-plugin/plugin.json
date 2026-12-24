@@ -2,7 +2,7 @@
   "name": "mesharc",
   "displayName": "MeshArc",
   "version": "0.4.0",
-  "description": "MeshArc web crawler: search the web, scrape pages to clean markdown, map and crawl sites past bot walls, see what changed between crawls, hand research questions to an agent, and keep searches on a schedule. Uses the hosted MeshArc MCP server; sign in once, no key to copy.",
+  "description": "MeshArc web crawler: search the web, scrape pages to clean markdown, map and crawl sites, those built with JavaScript too, see what changed between crawls, hand research questions to an agent, and keep searches on a schedule. Uses the hosted MeshArc MCP server; sign in once, no key to copy.",
   "author": {
     "name": "MeshArc",
     "email": "hello@mesharc.dev",

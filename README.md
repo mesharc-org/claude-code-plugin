@@ -1,6 +1,6 @@
 # MeshArc web crawler for Claude Code
 
-A Claude Code plugin that adds [MeshArc](https://mesharc.dev) to Claude Code. Claude can then search the web and read the result pages, turn pages into clean markdown, map and crawl sites past bot walls, watch a site on a schedule, and tell you what changed since the last crawl.
+A Claude Code plugin that adds [MeshArc](https://mesharc.dev) to Claude Code. Claude can then search the web and read the result pages, turn pages into clean markdown, map and crawl sites, those built with JavaScript too, watch a site on a schedule, and tell you what changed since the last crawl.
 
 It connects to the hosted MeshArc MCP server at `https://mcp.mesharc.dev/mcp`. There is nothing to install locally and no API key to copy: you sign in to mesharc.dev once.
 
