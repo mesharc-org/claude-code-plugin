@@ -24,7 +24,7 @@ claude plugin install mesharc@mesharc
 
 ## What you get
 
-- **The `mesharc` MCP server**, with tools for the web and for the sites you watch: `search_web`, `scrape_urls`, `screenshot_url`, `map_site`, `crawl_site`, `list_projects`, `get_project`, `create_project`, `update_project`, `archive_project`, `start_run`, `list_runs`, `list_pages`, `get_changes`, `run_agent`, `continue_agent`, `create_monitor`, `list_monitors`, `pause_monitor`, `get_monitor_rows`, `get_job` and `cancel_job`.
+- **The `mesharc` MCP server**, with 22 tools: `search_web`, `scrape_urls`, `screenshot_url`, `map_site`, `crawl_site`, `list_projects`, `get_project`, `create_project`, `update_project`, `archive_project`, `start_run`, `list_runs`, `list_pages`, `get_changes`, `run_agent`, `continue_agent`, `create_monitor`, `list_monitors`, `pause_monitor`, `get_monitor_rows`, `get_job` and `cancel_job`.
 - **A skill, `mesharc-web`**, that tells Claude which tool fits which request and how to avoid spending credits it does not need to.
 
 Try asking:
@@ -40,6 +40,8 @@ Try asking:
 - Nothing runs on your machine: the plugin is a skill (text) and the address of the hosted MCP server. It has no hooks, scripts or commands.
 - What Claude passes to a tool (URLs, search queries, questions for the agent, project settings) goes to `https://mcp.mesharc.dev`, which acts as the MeshArc workspace you signed in to. MeshArc fetches the pages, and keeps the results in that workspace.
 - A question for the agent, with the text of the pages it reads, also goes to OpenAI's model: from `run_agent` and `continue_agent`, and from a `create_monitor` of kind `agent` each time it runs. An agent run uses a model the workspace has connected only if it was set up that way in the MeshArc app or API; `run_agent` and `create_monitor` cannot choose one.
+- If a project names the workspace's own model (for `llm_extract` or `change_digest`), the text of its pages goes to that model.
+- Results also go to any webhook or chat address in a project's settings, and to the workspace's notification channels, email included.
 - What is stored, for how long, and who else handles it: [privacy policy](https://mesharc.dev/legal/privacy).
 - To disconnect, revoke the connection's key in MeshArc under Settings → API keys.
 

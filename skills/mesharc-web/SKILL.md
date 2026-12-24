@@ -6,7 +6,7 @@ description: Read, search and crawl the live web with the MeshArc tools. Use whe
 # Working with the web through MeshArc
 
 
-The `mesharc` MCP server gives you these tools. Pick the smallest one that answers the question.
+The `mesharc` MCP server gives you 22 tools. Pick the smallest one that answers the question.
 
 | The user wants | Use |
 |---|---|
