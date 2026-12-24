@@ -41,7 +41,7 @@ Try asking:
 - What Claude passes to a tool (URLs, search queries, questions for the agent, project settings) goes to `https://mcp.mesharc.dev`, which acts as the MeshArc workspace you signed in to. MeshArc fetches the pages, and keeps the results in that workspace.
 - A question for the agent, with the text of the pages it reads, also goes to OpenAI's model: from `run_agent` and `continue_agent`, and from a `create_monitor` of kind `agent` each time it runs. An agent run uses a model the workspace has connected only if it was set up that way in the MeshArc app or API; `run_agent` and `create_monitor` cannot choose one.
 - If a project names the workspace's own model (for `llm_extract` or `change_digest`), the text of its pages goes to that model.
-- Results also go to any webhook or chat address in a project's settings, and to the workspace's notification channels, email included.
+- Results also go to any webhook or chat address in a project's settings, to any database or storage connected to the project in the MeshArc app, and to the workspace's notification channels, email included.
 - What is stored, for how long, and who else handles it: [privacy policy](https://mesharc.dev/legal/privacy).
 - To disconnect, revoke the connection's key in MeshArc under Settings → API keys.
 
